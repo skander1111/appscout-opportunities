@@ -1,6 +1,6 @@
-# AppScout — Week 47 Report
+# AppScout — Week 48 Report
 **Top iOS & Android App Acquisition Opportunities**
-Generated: 16 November 2026 · Engine v2.2 · 20 niches scanned · 261 apps scored · Human-reviewed
+Generated: 23 November 2026 · Engine v2.2 · 20 niches scanned · 262 apps scored · Human-reviewed
 
 ---
 
@@ -25,14 +25,14 @@ Generated: 16 November 2026 · Engine v2.2 · 20 niches scanned · 261 apps scor
 | Niche | Weather |
 | Installs | 10,000,000+ |
 | Rating | ★ 4.70 |
-| Last update | **374 days ago** |
+| Last update | **381 days ago** |
 | Owner type | Solo indie |
 | Developer | Weather Forecast - WaiWao Studio |
 | Contact | wowodancerapp@outlook.com |
 | Play Store | com.weather.nold.forecast |
 
 **Why it's interesting**
-- 374 days without an update — strong abandonment signal
+- 381 days without an update — strong abandonment signal
 - 10,000,000+ installs in the Weather niche
 - ★ 4.70 rating — users are satisfied, retention is intact
 - Main complaints from reviews: none flagged
@@ -67,14 +67,14 @@ Skander Aloui
 | Niche | Timer |
 | Installs | 5,000,000+ |
 | Rating | ★ 4.90 |
-| Last update | **599 days ago** |
+| Last update | **606 days ago** |
 | Owner type | Solo indie |
 | Developer | Eugene Sharafan |
 | Contact | evgeniysharafan.apps@gmail.com |
 | Play Store | com.evgeniysharafan.tabatatimer |
 
 **Why it's interesting**
-- 599 days without an update — strong abandonment signal
+- 606 days without an update — strong abandonment signal
 - 5,000,000+ installs in the Timer niche
 - ★ 4.90 rating — users are satisfied, retention is intact
 - Main complaints from reviews: none flagged
@@ -109,14 +109,14 @@ Skander Aloui
 | Niche | Meditation |
 | Installs | 1,000,000+ |
 | Rating | ★ 4.59 |
-| Last update | **714 days ago** |
+| Last update | **721 days ago** |
 | Owner type | Small studio |
 | Developer | Ingenio, LLC |
 | Contact | help@simplehabit.com |
 | Play Store | com.simplehabit.simplehabitapp |
 
 **Why it's interesting**
-- 714 days without an update — strong abandonment signal
+- 721 days without an update — strong abandonment signal
 - 1,000,000+ installs in the Meditation niche
 - ★ 4.59 rating — users are satisfied, retention is intact
 - Main complaints from reviews: none flagged
@@ -151,14 +151,14 @@ Skander Aloui
 | Niche | Quiz |
 | Installs | 10,000,000+ |
 | Rating | ★ 4.69 |
-| Last update | **367 days ago** |
+| Last update | **374 days ago** |
 | Owner type | Small studio |
 | Developer | Quizizz Inc. |
 | Contact | app_support@quizizz.com |
 | Play Store | com.quizizz_mobile |
 
 **Why it's interesting**
-- 367 days without an update — strong abandonment signal
+- 374 days without an update — strong abandonment signal
 - 10,000,000+ installs in the Quiz niche
 - ★ 4.69 rating — users are satisfied, retention is intact
 - Main complaints from reviews: none flagged
@@ -193,14 +193,14 @@ Skander Aloui
 | Niche | Barcode Scanner |
 | Installs | 1,000,000+ |
 | Rating | ★ 4.55 |
-| Last update | **413 days ago** |
+| Last update | **420 days ago** |
 | Owner type | Small studio |
 | Developer | Cognex Corporation |
 | Contact | sdksales@cognex.com |
 | Play Store | com.manateeworks.barcodescanners |
 
 **Why it's interesting**
-- 413 days without an update — strong abandonment signal
+- 420 days without an update — strong abandonment signal
 - 1,000,000+ installs in the Barcode Scanner niche
 - ★ 4.55 rating — users are satisfied, retention is intact
 - Main complaints from reviews: none flagged
@@ -233,7 +233,7 @@ Skander Aloui
 ---
 
 ### #6 — PDF Pro: Edit, Sign & Fill PDF ⭐ Top pick this week
-**Score: 90 · 304 days stale · Action: Monitor**
+**Score: 90 · 311 days stale · Action: Monitor**
 
 | | |
 |---|---|
@@ -243,14 +243,14 @@ Skander Aloui
 | Owner type | Small studio |
 | Contact | pdffeedback@wps.com |
 
-**Signal:** 61 days from acquisition threshold. Main complaints: none flagged. Monitor for continued staleness.
+**Signal:** 54 days from acquisition threshold. Main complaints: none flagged. Monitor for continued staleness.
 
 **Flag for follow-up:** Set a reminder for January 2027.
 
 ---
 
 ### #7 — QR & Barcode Scanner
-**Score: 80 · 235 days stale · Action: Monitor**
+**Score: 80 · 242 days stale · Action: Monitor**
 
 | | |
 |---|---|
@@ -260,14 +260,14 @@ Skander Aloui
 | Owner type | Small studio |
 | Contact | android@qrbot.net |
 
-**Signal:** 130 days from acquisition threshold. Main complaints: none flagged. Monitor for continued staleness.
+**Signal:** 123 days from acquisition threshold. Main complaints: none flagged. Monitor for continued staleness.
 
 **Flag for follow-up:** Set a reminder for April 2027.
 
 ---
 
 ### #8 — Alarm Clock Xtreme & Timer
-**Score: 80 · 221 days stale · Action: Monitor**
+**Score: 80 · 228 days stale · Action: Monitor**
 
 | | |
 |---|---|
@@ -277,14 +277,14 @@ Skander Aloui
 | Owner type | Small studio |
 | Contact | mobile-support@avg.com |
 
-**Signal:** 144 days from acquisition threshold. Main complaints: none flagged. Monitor for continued staleness.
+**Signal:** 137 days from acquisition threshold. Main complaints: none flagged. Monitor for continued staleness.
 
 **Flag for follow-up:** Set a reminder for April 2027.
 
 ---
 
 ### #9 — Dictionary
-**Score: 80 · 343 days stale · Action: Monitor**
+**Score: 80 · 350 days stale · Action: Monitor**
 
 | | |
 |---|---|
@@ -294,26 +294,26 @@ Skander Aloui
 | Owner type | Small studio |
 | Contact | support@tfd.com |
 
-**Signal:** **Approaching acquisition threshold in 22 days.** Main complaints: none flagged. Monitor for continued staleness.
+**Signal:** **Approaching acquisition threshold in 15 days.** Main complaints: none flagged. Monitor for continued staleness.
 
 **Flag for follow-up:** Set a reminder for December 2026.
 
 ---
 
-### #10 — Simple Alarm Clock
-**Score: 80 · 216 days stale · Action: Monitor**
+### #10 — QR Code & Barcode Scanner
+**Score: 80 · 298 days stale · Action: Monitor**
 
 | | |
 |---|---|
-| Niche | Timer |
-| Installs | 50,000,000+ |
-| Rating | ★ 4.52 |
-| Owner type | Small studio |
-| Contact | info@moulasoftware.com |
+| Niche | Barcode Scanner |
+| Installs | 10,000,000+ |
+| Rating | ★ 4.40 |
+| Owner type | Solo indie |
+| Contact | camvision.app@gmail.com |
 
-**Signal:** 149 days from acquisition threshold. Main complaints: none flagged. Monitor for continued staleness.
+**Signal:** 67 days from acquisition threshold. Main complaints: none flagged. Monitor for continued staleness.
 
-**Flag for follow-up:** Set a reminder for April 2027.
+**Flag for follow-up:** Set a reminder for February 2027.
 
 ---
 
@@ -322,10 +322,12 @@ Skander Aloui
 
 | App | Installs | Rating | Days stale | Niche | When to contact |
 |-----|----------|--------|------------|-------|-----------------|
-| Wallpaper Engine | 10,000,000+ | ★ 3.96 | 172 | Wallpaper | June 2027 |
-| Barcode Scanner - Price Finder | 5,000,000+ | ★ 4.75 | 139 | Barcode Scanner | July 2027 |
-| Dictionary - WordWeb | 5,000,000+ | ★ 4.42 | 149 | Dictionary | July 2027 |
-| Weather - Meteored Pro News | 100,000+ | ★ 4.62 | 135 | Weather | July 2027 |
+| Wallpaper Engine | 10,000,000+ | ★ 3.96 | 179 | Wallpaper | June 2027 |
+| Barcode Scanner - Price Finder | 5,000,000+ | ★ 4.75 | 146 | Barcode Scanner | July 2027 |
+| Unit Converter | 100,000+ | ★ 4.44 | 151 | Unit Converter | July 2027 |
+| Dictionary - WordWeb | 5,000,000+ | ★ 4.42 | 156 | Dictionary | July 2027 |
+| QR Code & Barcode Scanner PRO | 500,000+ | ★ 4.75 | 121 | Barcode Scanner | August 2027 |
+| Weather - Meteored Pro News | 100,000+ | ★ 4.63 | 142 | Weather | July 2027 |
 
 ---
 
@@ -337,7 +339,7 @@ Skander Aloui
 | Wallpapers | ⛔ High | Large company or active studio |
 | Samsung Calculator | ⛔ High | Large company or active studio |
 | Samsung Notes | ⛔ High | Large company or active studio |
-| Clock | ⛔ High | Large company or active studio |
+| Evernote - Note Organizer | ⛔ High | Large company or active studio |
 
 ---
 
@@ -347,13 +349,13 @@ Top niches by opportunity density:
 
 | Niche | Valid apps | Avg score | Acquisition targets |
 |-------|-----------|-----------|---------------------|
-| PDF Tools | 19 | 52 | 0 |
-| Weather | 19 | 50 | 1 |
-| Dictionary | 10 | 49 | 0 |
-| Notepad | 5 | 47 | 0 |
-| Timer | 21 | 46 | 2 |
+| PDF Tools | 19 | 51 | 0 |
+| Weather | 22 | 50 | 1 |
+| Notepad | 17 | 49 | 1 |
+| Dictionary | 10 | 48 | 0 |
 | Quiz | 9 | 46 | 1 |
 | Prayer Times | 10 | 46 | 0 |
+| Timer | 8 | 45 | 1 |
 | Meditation | 9 | 45 | 1 |
 
 ---
